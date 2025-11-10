@@ -51,12 +51,3 @@ Ra = \frac{\sigma}{1.11}
 
 ---
 
-## 🔁 System Block Diagram
-
-```mermaid
-flowchart LR
-    A[Power Source (5V)] --> B[Laser Diode]
-    B --> C[Reflected Light Sensor (BH1750)]
-    C --> D[Arduino Microcontroller]
-    D --> E[LCD Display (Ra Output)]
-    F[Laser shines onto metal surface] -.-> B
